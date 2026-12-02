@@ -1,0 +1,26 @@
+{
+  "name": "@qzsecftb/dsh-deeds",
+  "version": "0.1.0",
+  "description": "真事记账：把工具层面的成败记下来，作为背景告诉模型，不改情绪数值。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": { "default": "./lib/index.js" },
+    "./package.json": "./package.json"
+  },
+  "files": ["lib", "cordis.patch.yml", "README.md"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xfgil/dsh-deeds.git"
+  },
+  "homepage": "https://github.com/xfgil/dsh-deeds#readme",
+  "bugs": {
+    "url": "https://github.com/xfgil/dsh-deeds/issues"
+  },
+  "scripts": {
+    "test": "node --check lib/index.js && node --check lib/deeds.js && node test/selftest.mjs"
+  },
+  "engines": { "node": ">=22" },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } }
+}
