@@ -1,0 +1,7 @@
+- insert:
+    - id: deeds
+      name: "@qzsecftb/dsh-deeds"
+      config:
+        enabled: true
+        keep: 24
+        windowMin: 180
